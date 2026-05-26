@@ -1,10 +1,14 @@
+<h1 align="center" style="font-weight: bold;">Login Page example in Angular 💻</h1>
+
+<div align="center">
+
 [TYPESCRIPT__BADGE]: https://img.shields.io/badge/typescript-D4FAFF?style=for-the-badge&logo=typescript
 [ANGULAR__BADGE]: https://img.shields.io/badge/Angular-red?style=for-the-badge&logo=angular
 
-<h1 align="center" style="font-weight: bold;">Login Page example in Angular 💻</h1>
-
 ![angular][ANGULAR__BADGE]
 ![typescript][TYPESCRIPT__BADGE]
+
+</div>
 
 <p align="center">
  <a href="#about">About</a> • 
